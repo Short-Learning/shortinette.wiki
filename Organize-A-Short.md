@@ -49,7 +49,7 @@ up:
 
 #### Installing Packages
 You'll need Docker, Tmux, and SQLite3. Use this
-[installation script](scripts/server-setup.sh) to set everything up. It will
+[installation script](https://github.com/42-Short/shortinette/blob/main/docs/scripts/server-setup.sh) to set everything up. It will
 also create a user named `Short` - make sure to save the password it generates!
 If you don't, you will need to pull up the Born2beRoot tutorial you blindly
 followed to change the password ^^
